@@ -67,7 +67,7 @@ export const ShopProvider = ({ children }) => {
     const productIndex = state.products.findIndex((p) => p.id === product.id);
     let updatedProduct = [...state.products];
 
-    if (productIndex <= 0) {
+    if (newQuantity <= 0) {
       updatedProduct = updatedProduct.filter((pro) => pro.id !== product.id);
     } else {
       updatedProduct[productIndex] = {

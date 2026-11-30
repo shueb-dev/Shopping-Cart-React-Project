@@ -25,7 +25,7 @@ const ShopReducer = (state, action) => {
     case "CALCULATE_TOTAL_PRICE":
       return {
         ...state,
-        products: payload.Total,
+        Total: payload.Total,
       };
     case "CLEAR_CART":
       return initialState;
